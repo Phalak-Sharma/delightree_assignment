@@ -45,6 +45,7 @@ orders.csv
 5. Start the Server
 The server will start on port 3000, and GraphiQL interface will be available at `http://localhost:3000/graphql`
 
+6. test pointer for PR
 
 ### Queries & Mutations
 Check file queries.graphql 
